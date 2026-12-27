@@ -1,20 +1,20 @@
 {
-    "version": "0.2.3",
+    "version": "0.3.0",
     "description": "Calculations for the position of the sun and moon",
     "homepage": "https://github.com/sj14/astral",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sj14/astral/releases/download/v0.2.3/astral_0.2.3_windows_amd64.exe#/astral.exe",
-            "hash": "1620118eae18b17ae0502130097b2c11519c6ca426e1b7367df4c0f47a5e1541"
+            "url": "https://github.com/sj14/astral/releases/download/v0.3.0/astral_0.3.0_windows_amd64.exe#/astral.exe",
+            "hash": "07ae59bfc29c1d309c59a877f2642cc921f42690d385b77b0c12117aa79b3726"
         },
         "32bit": {
-            "url": "https://github.com/sj14/astral/releases/download/v0.2.3/astral_0.2.3_windows_386.exe#/astral.exe",
-            "hash": "41f266fc4882a7e03a26e3287b9232f651dada344a8638af05c2b8b39c09fa0d"
+            "url": "https://github.com/sj14/astral/releases/download/v0.3.0/astral_0.3.0_windows_386.exe#/astral.exe",
+            "hash": "bf69b8e077dd6709893602f74604be2d3a8e4448768d7665e0dc4ef74782e480"
         },
         "arm64": {
-            "url": "https://github.com/sj14/astral/releases/download/v0.2.3/astral_0.2.3_windows_arm64.exe#/astral.exe",
-            "hash": "82e3698f9ce5fd31f3585eaeeb0829ffd109be39b90a438cda420301f3582f92"
+            "url": "https://github.com/sj14/astral/releases/download/v0.3.0/astral_0.3.0_windows_arm64.exe#/astral.exe",
+            "hash": "2c51a9c1862c61123faca956113281332ac4e0b53bedef1f712422303cb9600a"
         }
     },
     "bin": "astral.exe",
